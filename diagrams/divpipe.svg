@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1566 136" role="img" aria-labelledby="title">
+  <title id="title">Divpipe workflow</title>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto">
+    <path d="M0 0L8 4L0 8z" fill="#243e60"/>
+  </marker></defs>
+  <g fill="none" stroke="#243e60" stroke-width="1.5" marker-end="url(#arrow)">
+    <path d="M166 103h13"/><path d="M340 103h13"/><path d="M514 103h13"/><path d="M688 103h13"/><path d="M862 103h13"/><path d="M1036 103h13"/><path d="M1210 103h13"/><path d="M1131 58v17"/><path d="M1210 103h5V33H1397"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="14" fill="#172b42">
+    <g transform="translate(8 78)">
+    <rect width="158" height="50" rx="5" fill="#f4f6f8" stroke="#243e60"/>
+    <text x="79" y="25" text-anchor="middle" dominant-baseline="central">iShares raw JSON</text>
+  </g><g transform="translate(182 78)">
+    <rect width="158" height="50" rx="5" fill="#f4f6f8" stroke="#243e60"/>
+    <text x="79" y="25" text-anchor="middle" dominant-baseline="central">iShares normalise</text>
+  </g><g transform="translate(356 78)">
+    <rect width="158" height="50" rx="5" fill="#f4f6f8" stroke="#243e60"/>
+    <text x="79" y="25" text-anchor="middle" dominant-baseline="central">ETF holdings input</text>
+  </g><g transform="translate(530 78)">
+    <rect width="158" height="50" rx="5" fill="#f4f6f8" stroke="#243e60"/>
+    <text x="79" y="25" text-anchor="middle" dominant-baseline="central">Stage 1 ingest</text>
+  </g><g transform="translate(704 78)">
+    <rect width="158" height="50" rx="5" fill="#f4f6f8" stroke="#243e60"/>
+    <text x="79" y="25" text-anchor="middle" dominant-baseline="central">Canonical seed artefacts</text>
+  </g><g transform="translate(878 78)">
+    <rect width="158" height="50" rx="5" fill="#f4f6f8" stroke="#243e60"/>
+    <text x="79" y="25" text-anchor="middle" dominant-baseline="central">Event linking</text>
+  </g><g transform="translate(1052 78)">
+    <rect width="158" height="50" rx="5" fill="#f4f6f8" stroke="#243e60"/>
+    <text x="79" y="25" text-anchor="middle" dominant-baseline="central">Severity model</text>
+  </g><g transform="translate(1226 78)">
+    <rect width="158" height="50" rx="5" fill="#f4f6f8" stroke="#243e60"/>
+    <text x="79" y="25" text-anchor="middle" dominant-baseline="central">QA queues</text>
+  </g><g transform="translate(1400 8)">
+    <rect width="158" height="50" rx="5" fill="#f4f6f8" stroke="#243e60"/>
+    <text x="79" y="25" text-anchor="middle" dominant-baseline="central">Replayable outputs</text>
+  </g><g transform="translate(1052 8)">
+    <rect width="158" height="50" rx="5" fill="#f4f6f8" stroke="#243e60"/>
+    <text x="79" y="25" text-anchor="middle" dominant-baseline="central">Operator overrides</text>
+  </g>
+  </g>
+</svg>

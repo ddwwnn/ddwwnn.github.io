@@ -23,18 +23,7 @@
 <p>Where the evidence is insufficient, the appropriate treatment is not finalisation. <code>divpipe</code> links the observations, builds economic-event level signals and routes the case into an explicit QA surface.</p>
 <h2 id="v1-structure">v1 structure</h2>
 <p>The v1 workflow is organised around three stages.</p>
-<div class="mermaid">
-flowchart LR
-    A[iShares raw JSON] --> B[iShares normalise]
-    B --> C[ETF holdings input]
-    C --> D[Stage 1 ingest]
-    D --> E[Canonical seed artefacts]
-    E --> F[Event linking]
-    F --> G[Severity model]
-    G --> H[QA queues]
-    I[Operator overrides] --> G
-    G --> J[Replayable outputs]
-</div>
+<p><img src="/diagrams/divpipe.svg" alt="Divpipe workflow: iShares inputs pass through intake, linking and severity scoring into QA and replayable outputs. Operator overrides feed severity scoring."></p>
 <p>The routing view is intentionally shown as a horizontal control flow.</p>
 <h3 id="stage-0-holdings-preparation">Stage 0: holdings preparation</h3>
 <p>Stage 0 prepares holdings inputs from iShares raw JSON snapshots.</p>
@@ -80,4 +69,4 @@ flowchart LR
 <p>Accordingly, the scope is limited to reproducible ingestion, explicit review surfaces and controlled treatment of imperfect observations.</p>
 <h2 id="design-conclusion">Design conclusion</h2>
 <p>Provider access and CSV generation are implementation details unless the pipeline also defines the boundary of trust: which observations may be consumed, which must be rejected, which require review and where downstream reliance should be withheld.</p>
-<p><code>divpipe</code> makes that boundary explicit by retaining uncertain dividend observations as reviewable evidence and by routing them through reproducible control surfaces rather than converting them into a falsely complete downstream file.</p> </main> <footer class="site-footer"> <p>© Dawoon Na</p> </footer> </div> <script type="module" src="/_astro/Layout.astro_astro_type_script_index_0_lang.CFCdKkTF.js"></script> </body> </html>
+<p><code>divpipe</code> makes that boundary explicit by retaining uncertain dividend observations as reviewable evidence and by routing them through reproducible control surfaces rather than converting them into a falsely complete downstream file.</p> </main> <footer class="site-footer"> <p>© Dawoon Na</p> </footer> </div> </body></html>
